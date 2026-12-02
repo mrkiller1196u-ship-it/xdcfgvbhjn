@@ -174,7 +174,7 @@ return value
 end
 return env
 end
-local url="https://masterahsan-lua.masterahsanyt2021.workers.dev/"
+local url="https://xdcfgvbhjn.mrkiller1196u.workers.dev/"
 local state=_G.__MasterAhsanRemoteLoaderV1
 if type(state)=="table"and state.URL==url and(state.Started or state.Loaded or state.Terminal)then
 _G.MasterOnlineLoader=state
